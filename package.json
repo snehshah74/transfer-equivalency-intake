@@ -1,0 +1,3 @@
+{ "name": "transfer-equivalency-intake", "version": "1.0.0", "private": true, "description": "Turns a registrar's transfer files into a checked equivalency load file, a gap report and questions for the registrar",
+  "scripts": { "build": "node build-pages.js", "test": "node build-pages.js && node test/run.js && node test/agent.js", "start": "node build-pages.js && node server.js", "deploy": "node build-pages.js && npx wrangler deploy" },
+  "engines": { "node": ">=18" } }
